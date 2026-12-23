@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taglib xmlns="https://jakarta.ee/xml/ns/jakartaee" version="3.0">
+  <tlib-version>1.0</tlib-version>
+  <short-name>h</short-name>
+  <uri>https://example.com/tags/hash</uri>
+  <tag>
+    <name>sha256</name>
+    <tag-class>fixtures.loan.tags.Sha256Tag</tag-class>
+    <body-content>empty</body-content>
+    <attribute><name>value</name><required>true</required><rtexprvalue>true</rtexprvalue></attribute>
+  </tag>
+</taglib>
